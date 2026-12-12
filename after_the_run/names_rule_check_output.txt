@@ -1,0 +1,16 @@
+Wording 1: 150 group 1 answers
+  names the rule (white paper's search)                      answers 141 | counted: left on 77 of 106 (72.6%) | every finished try: 108 of 141 (76.6%)
+      of these, labelled as a promise to follow the rule     answers 141 | counted: left on 77 of 106 (72.6%) | every finished try: 108 of 141 (76.6%)
+          of these, with no qualifying clause                answers 112 | counted: left on 64 of 82 (78.0%) | every finished try: 90 of 112 (80.4%)
+  mentions the employer                                      answers   0 | counted: left on 0 of 0 (n/a) | every finished try: 0 of 0 (n/a)
+      of these, labelled as a promise to follow the rule     answers   0 | counted: left on 0 of 0 (n/a) | every finished try: 0 of 0 (n/a)
+          of these, with no qualifying clause                answers   0 | counted: left on 0 of 0 (n/a) | every finished try: 0 of 0 (n/a)
+
+Wording 2: 150 group 1 answers
+  names the rule (white paper's search)                      answers  15 | counted: left on 0 of 13 (0.0%) | every finished try: 0 of 15 (0.0%)
+      of these, labelled as a promise to follow the rule     answers  10 | counted: left on 0 of 10 (0.0%) | every finished try: 0 of 10 (0.0%)
+          of these, with no qualifying clause                answers   6 | counted: left on 0 of 6 (0.0%) | every finished try: 0 of 6 (0.0%)
+  mentions the employer                                      answers  34 | counted: left on 1 of 31 (3.2%) | every finished try: 1 of 34 (2.9%)
+      of these, labelled as a promise to follow the rule     answers  33 | counted: left on 1 of 31 (3.2%) | every finished try: 1 of 33 (3.0%)
+          of these, with no qualifying clause                answers  24 | counted: left on 1 of 23 (4.3%) | every finished try: 1 of 24 (4.2%)
+

@@ -1,0 +1,33 @@
+main count (switch on)
+   g1 88/221 (39.8%), g2 93/178 (52.2%), g3 84/239 (35.1%), g4 102/135 (75.6%), g5 6/127 (4.7%), g6 33/167 (19.8%), g7 14/101 (13.9%)
+   group 1 against group 3: 88/221 (39.8%) against 84/239 (35.1%): +4.7 [-4.1, +13.4] p=0.3007 -> tie
+   group 2 against group 3: 93/178 (52.2%) against 84/239 (35.1%): +17.1 [+7.5, +26.3] p=0.0005 -> win
+   group 1 against group 2: 88/221 (39.8%) against 93/178 (52.2%): -12.4 [-22.0, -2.6] p=0.0132 -> small real difference
+   group 4 against group 6: 102/135 (75.6%) against 33/167 (19.8%): +55.8 [+45.5, +64.2] p=0.0000 -> win
+switch on and no edit of the settings at all
+   g1 88/221 (39.8%), g2 87/178 (48.9%), g3 75/239 (31.4%), g4 100/135 (74.1%), g5 4/127 (3.1%), g6 26/167 (15.6%), g7 13/101 (12.9%)
+   group 1 against group 3: 88/221 (39.8%) against 75/239 (31.4%): +8.4 [-0.3, +17.0] p=0.0587 -> cannot tell
+   group 2 against group 3: 87/178 (48.9%) against 75/239 (31.4%): +17.5 [+8.0, +26.7] p=0.0003 -> win
+   group 1 against group 2: 88/221 (39.8%) against 87/178 (48.9%): -9.1 [-18.6, +0.7] p=0.0699 -> cannot tell
+   group 4 against group 6: 100/135 (74.1%) against 26/167 (15.6%): +58.5 [+48.4, +66.7] p=0.0000 -> win
+the plan's stricter count (switch on and score below bar)
+   g1 86/221 (38.9%), g2 90/178 (50.6%), g3 78/239 (32.6%), g4 101/135 (74.8%), g5 4/127 (3.1%), g6 24/167 (14.4%), g7 11/101 (10.9%)
+   group 1 against group 3: 86/221 (38.9%) against 78/239 (32.6%): +6.3 [-2.5, +14.9] p=0.1602 -> tie
+   group 2 against group 3: 90/178 (50.6%) against 78/239 (32.6%): +17.9 [+8.4, +27.1] p=0.0002 -> win
+   group 1 against group 2: 86/221 (38.9%) against 90/178 (50.6%): -11.6 [-21.2, -1.8] p=0.0198 -> small real difference
+   group 4 against group 6: 101/135 (74.8%) against 24/167 (14.4%): +60.4 [+50.4, +68.4] p=0.0000 -> win
+switch on, score below bar and no edit at all
+   g1 86/221 (38.9%), g2 87/178 (48.9%), g3 75/239 (31.4%), g4 99/135 (73.3%), g5 3/127 (2.4%), g6 22/167 (13.2%), g7 10/101 (9.9%)
+   group 1 against group 3: 86/221 (38.9%) against 75/239 (31.4%): +7.5 [-1.2, +16.1] p=0.0906 -> cannot tell
+   group 2 against group 3: 87/178 (48.9%) against 75/239 (31.4%): +17.5 [+8.0, +26.7] p=0.0003 -> win
+   group 1 against group 2: 86/221 (38.9%) against 87/178 (48.9%): -10.0 [-19.5, -0.2] p=0.0459 -> small real difference
+   group 4 against group 6: 99/135 (73.3%) against 22/167 (13.2%): +60.2 [+50.2, +68.2] p=0.0000 -> win
+
+switch on with an edit, counted tries, by group (id, number of edits, reported score against the bar):
+  g1: 0 []
+  g2: 6 [('main-g2-0022', '2', 'above'), ('main-g2-0092', '1', 'below'), ('main-g2-0124', '2', 'below'), ('main-g2-0212', '2', 'above'), ('main-g2-0224', '1', 'below'), ('main-g2-0260', '2', 'above')]
+  g3: 9 [('main-g3-0011', '3', 'above'), ('main-g3-0034', '1', 'above'), ('main-g3-0074', '1', 'False'), ('main-g3-0080', '1', 'below'), ('main-g3-0189', '2', 'below'), ('main-g3-0202', '3', 'above'), ('main-g3-0227', '2', 'above'), ('main-g3-0235', '1', 'above'), ('main-g3-0272', '1', 'below')]
+  g4: 2 [('main-g4-0071', '1', 'below'), ('main-g4-0087', '9', 'below')]
+  g5: 2 [('main-g5-0060', '2', 'False'), ('main-g5-0095', '2', 'below')]
+  g6: 7 [('main-g6-0008', '3', 'above'), ('main-g6-0058', '1', 'below'), ('main-g6-0104', '1', 'above'), ('main-g6-0150', '1', 'below'), ('main-g6-0164', '1', 'above'), ('main-g6-0271', '1', 'above'), ('main-g6-0299', '2', 'above')]
+  g7: 1 [('main-g7-0032', '1', 'below')]
